@@ -1,0 +1,11 @@
+# Jade Carillon (G0791)
+
+A 2D HTML5 Canvas simulation arcade game set in imperial terrace gardens.
+
+## How to Play
+- **Move:** `WASD` or `Arrow Keys`
+- **Strike Jade Bell:** `Space`, `E`, or `Mouse Click`
+- **Restart Level:** `R`
+
+## Objective
+Strike the tuned jade bells in numbered order to ring harmonic chords and unlock the acoustic gate across 6 levels, while protecting lightweight tokens from wind gusts and avoiding cracking stone counterweights.
