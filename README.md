@@ -11,3 +11,5 @@ A 2D HTML5 Canvas simulation arcade game set in imperial terrace gardens.
 Strike the tuned jade bells in numbered order to ring harmonic chords and unlock the acoustic gate across 6 levels, while protecting lightweight tokens from wind gusts and avoiding cracking stone counterweights.
 
 <!-- build-step-13 -->
+
+<!-- build-step-14 -->
