@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jade Carillon — Imperial Terrace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="badge">G0791</span>
+        <h1>Jade Carillon</h1>
+      </div>
+      <div class="hud-pills">
+        <div class="pill">Level <span id="hud-level">1 / 6</span></div>
+        <div class="pill">Chords <span id="hud-chords">0 / 2</span></div>
+        <div class="pill">Wind <span id="hud-wind">Calm</span></div>
+        <div class="pill">Score <span id="hud-score">0</span></div>
+      </div>
+      <div class="controls-bar">
+        <button id="btn-restart" class="btn-small" title="Restart Level (R)">Restart (R)</button>
+        <button id="btn-help" class="btn-small">Help</button>
+      </div>
+    </header>
+
+    <main class="canvas-wrap">
+      <canvas id="game-canvas" width="960" height="580"></canvas>
+
+      <div id="overlay-start" class="overlay active">
+        <div class="card">
+          <h2>Jade Carillon</h2>
+          <p class="subtitle">Imperial Terrace Gardens</p>
+          <p class="desc">
+            Strike the tuned jade bells in the right order to ring harmonic chords and unlock acoustic gates.
+            Watch out for wind gusts pushing tokens off ledges and cracking stone counterweights!
+          </p>
+          <div class="how-grid">
+            <div><strong>Move:</strong> WASD or Arrow Keys</div>
+            <div><strong>Strike Bell:</strong> Space / E or Click</div>
+            <div><strong>Tokens:</strong> Keep tokens safe from wind</div>
+            <div><strong>Restart:</strong> Press R anytime</div>
+          </div>
+          <button id="btn-start" class="btn-primary">Start Level 1</button>
+        </div>
+      </div>
+
+      <div id="overlay-win" class="overlay">
+        <div class="card">
+          <h2 id="win-title">Gate Unlocked!</h2>
+          <p id="win-desc" class="desc">The harmonic chord echoed across the terrace.</p>
+          <button id="btn-next" class="btn-primary">Next Level</button>
+        </div>
+      </div>
+
+      <div id="overlay-lose" class="overlay">
+        <div class="card">
+          <h2 class="danger">Terrace Disrupted!</h2>
+          <p id="lose-reason" class="desc">A cracking stone counterweight hit you.</p>
+          <button id="btn-retry" class="btn-primary">Try Again (R)</button>
+        </div>
+      </div>
+
+      <div id="overlay-victory" class="overlay">
+        <div class="card">
+          <h2 class="gold">Master of the Carillon!</h2>
+          <p class="desc">You unlocked all 6 acoustic gates across the imperial gardens!</p>
+          <p class="final-score">Final Score: <span id="final-score">0</span></p>
+          <button id="btn-play-again" class="btn-primary">Play Again</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bottom-bar">
+      <span id="level-hint">Level 1: Strike the two jade bells in order to unlock the acoustic gate.</span>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
