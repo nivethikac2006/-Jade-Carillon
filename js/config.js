@@ -1,0 +1,20 @@
+export const CONFIG = {
+  WIDTH: 960,
+  HEIGHT: 580,
+  PLAYER_RADIUS: 14,
+  PLAYER_SPEED: 250,
+  WIND_CYCLE_SECONDS: 8,
+  WIND_GUST_DURATION: 2.8,
+  COLORS: {
+    bg: "#0b1411",
+    grid: "#152620",
+    jade: "#3ecf8e",
+    jadeLit: "#9effd1",
+    gold: "#f0c96b",
+    stone: "#5a6360",
+    stoneCrack: "#ff6b6b",
+    token: "#ffd166",
+    wind: "rgba(160, 235, 220, 0.25)",
+    player: "#f0c96b",
+  },
+};
